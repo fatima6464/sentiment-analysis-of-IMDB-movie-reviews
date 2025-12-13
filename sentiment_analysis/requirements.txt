@@ -1,6 +1,0 @@
-fastapi
-uvicorn # Web server for FastAPI
-pydantic
-joblib # For loading the .pkl files
-scikit-learn # The model likely depends on this for its structure
-pandas # Include if used in preprocessor.py or the model depends on it
